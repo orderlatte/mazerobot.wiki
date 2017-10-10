@@ -1,4 +1,4 @@
-This is to build maze robot to solve maze in LG SW Architect course of CMU.
+These are to build maze robot to solve maze in LG SW Architect course of CMU.
 
 * Project management: Trello + Elegantt - https://trello.com/b/j5T3dXtO
 * Communication: Slack - https://lg-sa2017-team4.slack.com
